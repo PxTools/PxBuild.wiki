@@ -5,7 +5,9 @@ CODED_DIM1;CODED_DIM2;CODED_DIM3;TIME;MEASURE1;MEASURE1_SYMBOL;MEASURE2;MEASURE2
 
 where MEASUREn_SYMBOL lets you specify why MEASUREn has no value. If a row has a value for MEASUREn then the value of MEASUREn_SYMBOL has no effect.
 The valid strings for data in the *_SYMBOL columns are empty, 1 to 6 dots and -
-The a row has empty MEASUREn and empty MEASUREn_SYMBOL, the value from missingCell in config is used.  
+The a row has empty MEASUREn and empty MEASUREn_SYMBOL, the value from missingCell in config is used.
+An empty MEASUREn_SYMBOL column may be ommited. 
+  
 
 
 
