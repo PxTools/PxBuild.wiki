@@ -13,30 +13,31 @@ Keyword that are not really implemented:
 |HIERARCHYLEVELSOPEN|||
 |HIERARCHYNAMES|||
 |DEFAULT-GRAPH||obsolete?|
+|CONFIDENTIAL||obsolete?|
+|PARTITIONED|||
 
 
 Round 1:
-|px_keyword|Done|comment|
+|px_keyword|seen in output|comment|
 |---------|---------|---------|
 |CHARSET|Y||
 |AXIS-VERSION|Y||
 |CODEPAGE|Y||
 |LANGUAGE|Y||
 |LANGUAGES|Y||
-|CREATION-DATE|||
+|CREATION-DATE||Need to be able to turn this off for easy file vs file in tests|
 |FIRST-PUBLISHED|||
 |NEXT-UPDATE|||
 |UPDATE-FREQUENCY|||
 |TABLEID|Y||
 |SYNONYMS|||
-|DECIMALS|||
-|SHOWDECIMALS|||
+|DECIMALS|Y||
+|SHOWDECIMALS|Y||
 |ROUNDING|||
-|MATRIX|||
-|AGGREGALLOWED|||
-|SUBJECT-CODE|||
-|SUBJECT-AREA|||
-|CONFIDENTIAL|||
+|MATRIX|Y||
+|AGGREGALLOWED|Y||
+|SUBJECT-CODE|Y||
+|SUBJECT-AREA|Y||
 |COPYRIGHT|||
 |DESCRIPTION|||
 |TITLE|Y||
@@ -54,7 +55,6 @@ Round 1:
 |DOMAIN|Y||
 |VARIABLE-TYPE|Y||
 |MAP|||
-|PARTITIONED|||
 |ELIMINATION|Y||
 |PRECISION|Y||
 |LAST-UPDATED|Y||
