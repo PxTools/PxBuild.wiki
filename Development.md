@@ -1,17 +1,18 @@
 Keyword that are not really implemented:
 |px_keyword|comment||
+|----|--|--|
 |KEYS|||
 |ATTRIBUTE-ID|||
 |ATTRIBUTE-TEXT|||
 |ATTRIBUTES|||
-|AUTOPEN|||
-|PX-SERVER||Unused|
-|DIRECTORY-PATH||Unused|
+|AUTOPEN||obsolete?|
+|PX-SERVER||obsolete?|
+|DIRECTORY-PATH||obsolete?|
 |HIERARCHIES|||
 |HIERARCHYLEVELS|||
 |HIERARCHYLEVELSOPEN|||
 |HIERARCHYNAMES|||
-|DEFAULT-GRAPH|||
+|DEFAULT-GRAPH||obsolete?|
 
 
 Round 1:
