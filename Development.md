@@ -14,7 +14,8 @@ Keyword that are not really implemented:
 |HIERARCHYNAMES|||
 |DEFAULT-GRAPH||obsolete?|
 |CONFIDENTIAL||obsolete?|
-|PARTITIONED|||
+|PARTITIONED||obsolete?|
+|ROUNDING||obsolete?|
 
 
 Round 1:
@@ -33,7 +34,6 @@ Round 1:
 |SYNONYMS|||
 |DECIMALS|Y||
 |SHOWDECIMALS|Y||
-|ROUNDING|||
 |MATRIX|Y||
 |AGGREGALLOWED|Y||
 |SUBJECT-CODE|Y||
