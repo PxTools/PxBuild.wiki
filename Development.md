@@ -2,7 +2,7 @@ Keyword that are not really implemented:
 (remember output validation)
 |px_keyword|comment||
 |----|--|--|
-|KEYS|||
+|KEYS||There must be as many KEYSs as there are values in stub|
 |ATTRIBUTE-ID|||
 |ATTRIBUTE-TEXT|||
 |ATTRIBUTES|||
