@@ -3,7 +3,7 @@ Pxbuild accept datafiles in 2 formats parquet and semicolon-based csv. The csv i
 The columns is expected to look something like this:
 CODED_DIM1;CODED_DIM2;CODED_DIM3;TIME;MEASURE1;MEASURE1_SYMBOL;MEASURE2;MEASURE2_SYMBOL
 
-where MEASUREn_SYMBOL lets you specify why MEASUREn has no value. That is, what to write in a datacell which has no number. 
+where MEASUREn_SYMBOL lets you specify, via datasymbolX in config, what should be shown a datacell which has no number. 
 
 The columnnames must be unique and without "." (dot)  and uppercase (It works with lowercase, but "_SYMBOL" must be uppercase, so.)
 
