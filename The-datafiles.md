@@ -5,7 +5,7 @@ CODED_DIM1;CODED_DIM2;CODED_DIM3;TIME;MEASURE1;MEASURE1_SYMBOL;MEASURE2;MEASURE2
 
 where MEASUREn_SYMBOL lets you specify why MEASUREn has no value. That is, what to write in a datacell which has no number. 
 
-The columnnames must be uppercase, unique, without "."  (dot) 
+The columnnames must be unique and without "." (dot)  and uppercase (It works with lowercase, but "_SYMBOL" must be uppercase, so.)
 
 If a row has a value for MEASUREn then the value of MEASUREn_SYMBOL has no effect.
 The valid strings for data in the *_SYMBOL columns are empty, 1 to 6 dots and -
