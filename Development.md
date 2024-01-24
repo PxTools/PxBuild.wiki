@@ -60,7 +60,7 @@ Round 1:
 |DATANOTECELL|||
 |DATANOTESUM|||
 |VARIABLECODE|Y||
-|META-ID|Y||
+|META-ID|Y|on table, variaible and a specific measure|
 |DATA|Y||
 
 
