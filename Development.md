@@ -35,7 +35,7 @@ Round 1:
 |CODEPAGE|Y||
 |LANGUAGE|Y||
 |LANGUAGES|Y||
-|CREATION-DATE||Need to be able to turn this off for easy file vs file in tests|
+|CREATION-DATE|Y|  May be turned off for easy file vs file in tests|
 |FIRST-PUBLISHED|Y|Big pdf:The date when the data cube was first published in the format CCYYMMDD hh:mm. Me: The first time a cube with this id was published or is this for revisions:The first time data for 2023 was pulished  |
 |NEXT-UPDATE|Y||
 |TABLEID|Y||
