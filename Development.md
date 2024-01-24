@@ -17,8 +17,13 @@ Keyword that are not really implemented:
 |CONFIDENTIAL||obsolete?|
 |PARTITIONED||obsolete?|
 |ROUNDING||obsolete?|
-|STOCKFA||s S (stock), F(flow) and A (average), examples?|
+|STOCKFA|| S (stock), F(flow) and A (average), examples?|
 |MAP|||
+|SURVEY|||
+|LINK|||
+|DATABASE|||
+|INFOFILE|||
+|INFO|||
 
 
 Round 1:
@@ -66,13 +71,8 @@ Round 1:
 |CONTACT|Y||
 |REFPERIOD|Y||
 |BASEPERIOD|Y||
-|DATABASE|||
 |SOURCE|Y||
 |OFFICIAL-STATISTICS|||
-|SURVEY|||
-|LINK|||
-|INFOFILE|||
-|INFO|||
 |NOTEX|||
 |NOTE|||
 |VALUENOTEX|||
