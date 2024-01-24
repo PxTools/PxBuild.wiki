@@ -44,8 +44,8 @@ Round 1:
 |OFFICIAL-STATISTICS|Y||
 |NOTEX|Y|On table and on a coded dimention|
 |NOTE|Y|On table and on a coded dimention|
-|VALUENOTEX|||
-|VALUENOTE|||
+|VALUENOTEX|Y|on value a coded dimention and on a measure |
+|VALUENOTE|Y|on value a coded dimention and on a measure |
 |DATANOTE|||
 |CELLNOTEX|||
 |CELLNOTE|||
