@@ -42,8 +42,8 @@ Round 1:
 |BASEPERIOD|Y||
 |SOURCE|Y||
 |OFFICIAL-STATISTICS|Y||
-|NOTEX|Y|On table and on a variable|
-|NOTE|Y|On table and on a variable|
+|NOTEX|Y|On table and on a coded dimention|
+|NOTE|Y|On table and on a coded dimention|
 |VALUENOTEX|||
 |VALUENOTE|||
 |DATANOTE|||
@@ -60,7 +60,7 @@ Round 1:
 |DATANOTECELL|||
 |DATANOTESUM|||
 |VARIABLECODE|Y||
-|META-ID|Y|on table, variaible and a specific measure|
+|META-ID|Y|on table, coded dimentions and a specific measure|
 |DATA|Y||
 
 
