@@ -46,8 +46,8 @@ Round 1:
 |NOTE|Y|On table and on a coded dimention|
 |VALUENOTEX|Y|on value a coded dimention and on a measure |
 |VALUENOTE|Y|on value a coded dimention and on a measure |
-|DATANOTE|||
-|CELLNOTEX|||
+|DATANOTE||3 keytypes table, variable and value. DATANOTE("VARIABLE","VALUE")="*", and then you it recomends to prefix your note/valuenote text with "\*", hmm pxweb knows there is a note/valuenote already, so why?|
+|CELLNOTEX||CELLNOTE("\*","\*","Örebro", "1995")="Lekebergs kommun has been excluded from Örebro"|
 |CELLNOTE|||
 |DATASYMBOL1|Y||
 |DATASYMBOL2|Y||
@@ -57,8 +57,8 @@ Round 1:
 |DATASYMBOL6|Y||
 |DATASYMBOLNIL|Y||
 |DATASYMBOLSUM|Y||
-|DATANOTECELL|||
-|DATANOTESUM|||
+|DATANOTECELL||DATANOTECELL("*", "20", "*", "BE0101F2", "*")="Ae" . Subkeys are from CODES. text(Ae) is presented with figure 56Ae(?).  Hmm, similar to attributes?|
+|DATANOTESUM||What is the sum of 2 cells with DATANOTECELL|
 |VARIABLECODE|Y||
 |META-ID|Y|on table, coded dimentions and a specific measure|
 |DATA|Y||
