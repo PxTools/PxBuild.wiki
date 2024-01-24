@@ -1,34 +1,3 @@
-Keyword that are not really implemented:
-(remember output validation)
-|px_keyword|comment||
-|----|--|--|
-|KEYS||There must be as many KEYSs as there are values in stub|
-|ATTRIBUTE-ID|||
-|ATTRIBUTE-TEXT|||
-|ATTRIBUTES|||
-|AUTOPEN||obsolete?|
-|PX-SERVER||obsolete?|
-|DIRECTORY-PATH||obsolete?|
-|HIERARCHIES|||
-|HIERARCHYLEVELS|||
-|HIERARCHYLEVELSOPEN|||
-|HIERARCHYNAMES|||
-|DEFAULT-GRAPH||obsolete?|
-|CONFIDENTIAL||obsolete?|
-|PARTITIONED||obsolete?|
-|ROUNDING||obsolete?|
-|STOCKFA|| S (stock), F(flow) and A (average), examples?|
-|MAP|||
-|SURVEY|||
-|LINK|||
-|DATABASE|||
-|INFOFILE|||
-|INFO|||
-|UPDATE-FREQUENCY||1)Do we need this if we have NEXT-UPDATE. 2) In big pdf this is languageless (indicates a codelist) and 256 chars (indicates not a codelist) .|
-|SYNONYMS||issues/45|
-|DESCRIPTION||Needed?|
-|TIMEVAL||Needed?|
-
 
 Round 1:
 |px_keyword|seen in output|comment|
@@ -73,8 +42,8 @@ Round 1:
 |BASEPERIOD|Y||
 |SOURCE|Y||
 |OFFICIAL-STATISTICS|Y||
-|NOTEX|||
-|NOTE|||
+|NOTEX|Y|On table and on a variable|
+|NOTE|Y|On table and on a variable|
 |VALUENOTEX|||
 |VALUENOTE|||
 |DATANOTE|||
@@ -93,3 +62,37 @@ Round 1:
 |VARIABLECODE|Y||
 |META-ID|Y||
 |DATA|Y||
+
+
+Keyword that are not really implemented:
+(remember output validation)
+|px_keyword|comment||
+|----|--|--|
+|KEYS||There must be as many KEYSs as there are values in stub|
+|ATTRIBUTE-ID|||
+|ATTRIBUTE-TEXT|||
+|ATTRIBUTES|||
+|AUTOPEN||obsolete?|
+|PX-SERVER||obsolete?|
+|DIRECTORY-PATH||obsolete?|
+|HIERARCHIES|||
+|HIERARCHYLEVELS|||
+|HIERARCHYLEVELSOPEN|||
+|HIERARCHYNAMES|||
+|DEFAULT-GRAPH||obsolete?|
+|CONFIDENTIAL||obsolete?|
+|PARTITIONED||obsolete?|
+|ROUNDING||obsolete?|
+|STOCKFA|| S (stock), F(flow) and A (average), examples?|
+|MAP|||
+|SURVEY|||
+|LINK|||
+|DATABASE|||
+|INFOFILE|||
+|INFO|||
+|UPDATE-FREQUENCY||1)Do we need this if we have NEXT-UPDATE. 2) In big pdf this is languageless (indicates a codelist) and 256 chars (indicates not a codelist) .|
+|SYNONYMS||issues/45|
+|DESCRIPTION||Needed?|
+|TIMEVAL||Needed?|
+
+
