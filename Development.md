@@ -17,6 +17,8 @@ Keyword that are not really implemented:
 |CONFIDENTIAL||obsolete?|
 |PARTITIONED||obsolete?|
 |ROUNDING||obsolete?|
+|STOCKFA||s S (stock), F(flow) and A (average), examples?|
+|MAP|||
 
 
 Round 1:
@@ -55,12 +57,10 @@ Round 1:
 |PRESTEXT|Y||
 |DOMAIN|Y||
 |VARIABLE-TYPE|Y||
-|MAP|||
 |ELIMINATION|Y||
 |PRECISION|Y||
 |LAST-UPDATED|Y||
-|STOCKFA|||
-|CFPRICES|||
+|CFPRICES|Y||
 |DAYADJ|Y||
 |SEASADJ|Y||
 |CONTACT|Y||
