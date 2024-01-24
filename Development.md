@@ -26,6 +26,7 @@ Keyword that are not really implemented:
 |INFO|||
 |UPDATE-FREQUENCY||1)Do we need this if we have NEXT-UPDATE. 2) In big pdf this is languageless (indicates a codelist) and 256 chars (indicates not a codelist) .|
 |SYNONYMS||issues/45|
+|DESCRIPTION||Needed?|
 
 
 Round 1:
@@ -47,7 +48,6 @@ Round 1:
 |SUBJECT-CODE|Y||
 |SUBJECT-AREA|Y||
 |COPYRIGHT|Y||
-|DESCRIPTION|||
 |TITLE|Y||
 |DESCRIPTIONDEFAULT|Y||
 |CONTENTS|Y||
