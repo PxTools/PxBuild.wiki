@@ -1,1 +1,2 @@
-Welcome to the PxBuild wiki!
+Please see the docs-folder :-)
+
