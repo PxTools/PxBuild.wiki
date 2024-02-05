@@ -46,8 +46,8 @@ Round 1:
 |NOTE|Y|On table and on a coded dimention|
 |VALUENOTEX|Y|on value a coded dimention and on a measure |
 |VALUENOTE|Y|on value a coded dimention and on a measure |
-|CELLNOTEX||CELLNOTE("\*","\*","Örebro", "1995")="Lekebergs kommun has been excluded from Örebro"|
-|CELLNOTE|||
+|CELLNOTEX|Y|CELLNOTE("\*","\*","Örebro", "1995")="Lekebergs kommun has been excluded from Örebro"|
+|CELLNOTE|Y||
 |DATASYMBOL1|Y||
 |DATASYMBOL2|Y||
 |DATASYMBOL3|Y||
